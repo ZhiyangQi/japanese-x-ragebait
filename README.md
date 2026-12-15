@@ -63,15 +63,15 @@ The internal labels are LLM-generated pseudo-labels rather than manually establi
 
 ## Models
 
-[![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-FFD21E)](https://huggingface.co/ZhiyangQi97)
+[![Hugging Face Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-FFD21E)](https://huggingface.co/ZhiyangQi)
 
 The three trained checkpoints and their model cards are publicly available on Hugging Face.
 
 | Model | Base model | Hugging Face repository |
 | --- | --- | --- |
-| Rinna RoBERTa | [`rinna/japanese-roberta-base`](https://huggingface.co/rinna/japanese-roberta-base) | [`ZhiyangQi97/japanese-x-ragebait-rinna-roberta-base`](https://huggingface.co/ZhiyangQi97/japanese-x-ragebait-rinna-roberta-base) |
-| Tohoku BERT v3 | [`tohoku-nlp/bert-base-japanese-v3`](https://huggingface.co/tohoku-nlp/bert-base-japanese-v3) | [`ZhiyangQi97/japanese-x-ragebait-tohoku-bert-base-v3`](https://huggingface.co/ZhiyangQi97/japanese-x-ragebait-tohoku-bert-base-v3) |
-| LINE DistilBERT | [`line-corporation/line-distilbert-base-japanese`](https://huggingface.co/line-corporation/line-distilbert-base-japanese) | [`ZhiyangQi97/japanese-x-ragebait-line-distilbert-base`](https://huggingface.co/ZhiyangQi97/japanese-x-ragebait-line-distilbert-base) |
+| Rinna RoBERTa | [`rinna/japanese-roberta-base`](https://huggingface.co/rinna/japanese-roberta-base) | [`ZhiyangQi/japanese-x-ragebait-rinna-roberta-base`](https://huggingface.co/ZhiyangQi/japanese-x-ragebait-rinna-roberta-base) |
+| Tohoku BERT v3 | [`tohoku-nlp/bert-base-japanese-v3`](https://huggingface.co/tohoku-nlp/bert-base-japanese-v3) | [`ZhiyangQi/japanese-x-ragebait-tohoku-bert-base-v3`](https://huggingface.co/ZhiyangQi/japanese-x-ragebait-tohoku-bert-base-v3) |
+| LINE DistilBERT | [`line-corporation/line-distilbert-base-japanese`](https://huggingface.co/line-corporation/line-distilbert-base-japanese) | [`ZhiyangQi/japanese-x-ragebait-line-distilbert-base`](https://huggingface.co/ZhiyangQi/japanese-x-ragebait-line-distilbert-base) |
 
 ## Acknowledgments
 
